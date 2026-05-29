@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "eHnrdr/0Z1k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\olehs\\OneDrive\\Рабочий стол\\курсач\\InventoryManager\\InventoryManager.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\olehs\\.nuget\\packages\\materialdesigncolors\\2.1.4\\materialdesigncolors.2.1.4.nupkg.sha512",
+    "C:\\Users\\olehs\\.nuget\\packages\\materialdesignthemes\\4.9.0\\materialdesignthemes.4.9.0.nupkg.sha512",
+    "C:\\Users\\olehs\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.39\\microsoft.xaml.behaviors.wpf.1.1.39.nupkg.sha512"
+  ],
+  "logs": []
+}

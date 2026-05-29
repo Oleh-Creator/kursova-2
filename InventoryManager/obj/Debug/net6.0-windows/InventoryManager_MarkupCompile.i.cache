@@ -1,0 +1,20 @@
+﻿InventoryManager
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\olehs\OneDrive\Рабочий стол\курсач\InventoryManager\obj\Debug\net6.0-windows\
+InventoryManager
+none
+false
+TRACE;DEBUG;NET;NET6_0;NETCOREAPP
+C:\Users\olehs\OneDrive\Рабочий стол\курсач\InventoryManager\App.xaml
+71324388751
+
+17-670191582
+197-570435761
+MainWindow.xaml;Views\GroupDialog.xaml;Views\InviteDialog.xaml;Views\LoginWindow.xaml;Views\ProductDialog.xaml;Views\ProfileWindow.xaml;Views\StatisticsWindow.xaml;
+
+False
+

@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "1",
+    "OwnerLogin": "sof",
+    "Members": [
+      "sof",
+      "oleh"
+    ],
+    "CreatedAt": "2026-05-24T02:20:17.2652791+03:00"
+  },
+  {
+    "Name": "\u0433\u0440\u0443\u043F\u0430 1",
+    "OwnerLogin": "Oleh",
+    "Members": [
+      "Oleh",
+      "sof"
+    ],
+    "CreatedAt": "2026-05-29T02:47:43.0361823+03:00"
+  }
+]
